@@ -1,0 +1,158 @@
+.root-colors {
+  /* Paleta principal inspirada en las imágenes */
+}
+
+:root {
+  --bg-mint: #f3fff7;
+  --surface: #ffffff;
+  --text-primary: #0f172a;
+  --muted: #64748b;
+  --green-1: #00b140; /* claro */
+  --green-2: #0aa24a; /* medio */
+  --green-3: #007a33; /* oscuro */
+  --teal-1: #00a89e;
+  --orange: #ff8a00;
+  --pink: #ff3b6b;
+  --card-border: rgba(15,23,42,0.04);
+}
+
+.app-layout {
+  min-height: 100vh;
+  background: linear-gradient(90deg, #f6fff9 0%, #f2fff6 100%);
+  color: var(--text-primary);
+}
+
+.app-sidebar {
+  background: var(--surface);
+  color: var(--text-primary);
+  border-color: var(--card-border);
+  box-shadow: 0 6px 18px rgba(2,6,23,0.03);
+}
+
+.app-sidebar-brand {
+  color: var(--green-3);
+  font-weight: 600;
+}
+
+.app-sidebar-subtitle {
+  color: var(--muted);
+}
+
+.app-sidebar-icon {
+  background: linear-gradient(135deg, var(--green-1), var(--green-2));
+  color: #fff;
+}
+
+.app-sidebar-link {
+  color: #475569;
+}
+
+.app-sidebar-link:hover {
+  background: rgba(10,162,74,0.06);
+  color: var(--text-primary);
+}
+
+.app-sidebar-link-active {
+  background: linear-gradient(90deg, var(--green-1), var(--green-2));
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(10,162,74,0.12);
+}
+
+.app-main {
+  background: transparent;
+}
+
+.app-topbar {
+  color: var(--text-primary);
+}
+
+.app-button-primary {
+  background: linear-gradient(90deg, var(--green-1), var(--green-2));
+  color: #ffffff;
+  border-radius: 999px;
+  box-shadow: 0 18px 30px rgba(10,162,74,0.18);
+}
+
+.app-button-secondary {
+  background: linear-gradient(90deg, var(--green-2), var(--green-3));
+  color: #ffffff;
+  border-radius: 12px;
+}
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border-radius: 12px;
+  border: 1px solid var(--card-border);
+  box-shadow: 0 18px 30px rgba(2,6,23,0.04);
+}
+
+/* Badges and accents */
+.badge-green {
+  background: linear-gradient(90deg, var(--green-1), var(--green-2));
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+.accent-pink {
+  background: linear-gradient(90deg, #ff4b6b, #ff2d6f);
+  color: #fff;
+}
+
+.accent-orange {
+  background: linear-gradient(90deg, #ffb366, #ff8a00);
+  color: #fff;
+}
+
+.stat-number {
+  color: var(--green-3);
+  font-weight: 700;
+}
+
+/* Icon helper styles used across dashboards */
+.icon-dark {
+  background: linear-gradient(135deg, var(--green-3), var(--green-2));
+  color: #fff;
+}
+
+.icon-green {
+  background: linear-gradient(135deg, var(--green-1), var(--green-2));
+  color: #fff;
+}
+
+.bg-green-soft {
+  background: rgba(10,162,74,0.06);
+}
+
+/* Convertir paneles oscuros del app a superficie clara */
+.app-main .bg-gray-900,
+.app-main .bg-gray-800,
+.app-main .bg-gray-700,
+.app-main .bg-black\/20 {
+  background-color: #f8fafc !important;
+  color: inherit !important;
+  border-color: rgba(15,23,42,0.08) !important;
+}
+
+.app-main .bg-gray-900 .text-white,
+.app-main .bg-gray-800 .text-white,
+.app-main .bg-gray-700 .text-white {
+  color: var(--text-primary) !important;
+}
+
+.app-main .bg-gray-900 .text-gray-300,
+.app-main .bg-gray-800 .text-gray-300,
+.app-main .bg-gray-700 .text-gray-300 {
+  color: #475569 !important;
+}
+
+.app-main .border-gray-700 {
+  border-color: rgba(15,23,42,0.08) !important;
+}
+
+.app-main .bg-gray-900:hover,
+.app-main .bg-gray-800:hover,
+.app-main .bg-gray-700:hover {
+  background-color: #eef2ff !important;
+}
